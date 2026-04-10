@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TodoNet.Api.Tests/TodoNet.Api.Tests.csproj" />
+  <Project Path="TodoNet.Api/TodoNet.Api.csproj" />
+</Solution>
