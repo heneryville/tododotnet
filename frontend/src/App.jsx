@@ -6,7 +6,7 @@ import TodoList from './components/TodoList'
 function ProtectedRoute({ children }) {
   const { user, isAuthLoading } = useAuth()
 
-  if (isAuthLoading) return <p>Protected Route Loading…</p>
+  if (isAuthLoading) return <p>Loading…</p>
   if (!user) return <Navigate to="/" replace />
   return children
 }
