@@ -114,7 +114,9 @@ Integration tests use `WebApplicationFactory` with an isolated in-memory SQLite 
 
 ## Next steps
 - Add FE tests. I find these to be higher effort and lower value than BE tests, so skipped them. But they still have their place.
-- 
+- Include some of the features from below
+- Use Typescript on the FE
+- I'm not super happy with the concurrency/transaction boundaries. It's fine for what this app is doing, but would really need some kind of locking/transaction behavior if we were doing anything more complex
 
 ## Features that would be fun
 - Nested todo items
